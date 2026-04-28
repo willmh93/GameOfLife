@@ -1,0 +1,17 @@
+{
+  "default-registry": {
+    "kind": "builtin",
+    "baseline": "74e6536215718009aae747d86d84b78376bf9e09"
+  },
+  "registries": [
+    {
+      "kind": "git",
+      "baseline": "eb057afa26f0570904f7ef0b7539ec7e34dba5f0",
+      "repository": "https://github.com/willmh93/bitloop-registry.git",
+      "packages": [
+        "brotli-tool",
+        "bitloop"
+      ]
+    }
+  ]
+}
